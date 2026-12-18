@@ -19,7 +19,7 @@
 
 ```ts
 const whiteWizard = {
-  name:       "White Wizard",
+  name:       "Stackyknow",
   role:       "Full Stack Developer",
   location:   "🌍 Africa",
   languages:  ["Python", "TypeScript", "JavaScript"],
